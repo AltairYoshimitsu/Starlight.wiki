@@ -3,6 +3,7 @@ A. Core Values: we want this to be a community driven project. With this we want
 B. Motivation: we desire to make a gaming platform because it is the most accessible form of medium that all may enjoy. It goes across genders and age. We don’t want people to miss out as they may have felt with past trends. But this is not a trend this is a movement and will dismember any fear, uncertainty or doubt that may arise.
 
 C. Summary:
+
 	1. Community driven
 	2. Life long Learning
 	3. Positive Outlook
