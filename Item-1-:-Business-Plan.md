@@ -2,14 +2,16 @@
 Company Name: Starlight
 
 B. Long Term Vision Statement:
-Goals: with the rise of decentralized finance into the gaming space, there is only room for growth. The evolution of it rises opportunities. With this, my company Starlight hopes to bring AAA gaming. This game is in the vein of the classic space invaders with a more adventure medium. Players will be allowed to complete tasks and challenges to earn crypto in tokens called $Stars. With enough of these tokens one would be allowed to buy nft planets growing the Starlight Universe. 
 
-Idea: this idea arose from the evolution of gaming and the technological power force of decentralized finance.
+1. Goals: with the rise of decentralized finance into the gaming space, there is only room for growth. The evolution of it rises opportunities. With this, my company Starlight hopes to bring AAA gaming. This game is in the vein of the classic space invaders with a more adventure medium. Players will be allowed to complete tasks and challenges to earn crypto in tokens called $Stars. With enough of these tokens one would be allowed to buy nft planets growing the Starlight Universe. 
 
-Purpose, Values, Missions: possible questions one may ask for a company can be{ who will play this? What is long term goal? What support will it have for the future?} 
+2. Idea: this idea arose from the evolution of gaming and the technological power force of decentralized finance.
+
+3. Purpose, Values, Missions: possible questions one may ask for a company can be{ who will play this? What is long term goal? What support will it have for the future?} 
 
 C. External Opportunities that exist: 
-Marketing: During the presale and early stages of the token sale, the revenue gathered will be used to fund the marketing campaign, including paid promotions online and public billboards. There will be a large push from our Twitter in crypto trends with the use of data analytics. Our telegram, Discord will create a space for individuals who believe the project to interact with each other and invite new comers to inform of the product. Our YouTube will become our learning space to go into more details. Possible co-development with other companies could include using doge and shib inu to buy in game content. We will work with Binance and Coinbase to organize specific events. Routine giveaways will be had in our telegram and discord space. When the game is launched we will have monthly competitive challenges to win prizes. 
+
+1.Marketing: During the presale and early stages of the token sale, the revenue gathered will be used to fund the marketing campaign, including paid promotions online and public billboards. There will be a large push from our Twitter in crypto trends with the use of data analytics. Our telegram, Discord will create a space for individuals who believe the project to interact with each other and invite new comers to inform of the product. Our YouTube will become our learning space to go into more details. Possible co-development with other companies could include using doge and shib inu to buy in game content. We will work with Binance and Coinbase to organize specific events. Routine giveaways will be had in our telegram and discord space. When the game is launched we will have monthly competitive challenges to win prizes. 
 
 D. Team: I am Alberto Romero student at California State University East Bay perusing a Bachelors degree in computer science. I have had experience in independent projects in game platforms with experience in Unreal engine. I have also experience in crypto writing smart contracts in the ethereal platform, making 2d nft collections, and have analyzed and made profits with different crypto projects.
 
