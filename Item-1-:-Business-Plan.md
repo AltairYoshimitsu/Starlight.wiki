@@ -1,5 +1,5 @@
 
-Company Name: Starlight
+A. Company Name: Starlight
 
 B. Long Term Vision Statement:
 
